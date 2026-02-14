@@ -1,0 +1,21 @@
+# Build directories
+build/
+cmake-build-*/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ImGui settings
+imgui.ini
+
+# macOS
+.DS_Store
+
+# Compiled binaries
+*.o
+*.exe
+demo
